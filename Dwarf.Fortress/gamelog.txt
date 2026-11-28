@@ -85,3 +85,41 @@ Generating world using parameter set CREATE WORLD NOW = 4333335
 ** Starting New Outpost **
 *** STARTING NEW GAME ***
 ** Loading Fortress **
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 1111111
+ Seed: e2o0TZINTFXWgaelCybn
+ History Seed: 4ebmlqFLdT48UFXbfho4
+ Name Seed: MHf5Sb0FZ3PpToe9aZCL
+ Creature Seed: OeAL93tzLdVqdPx8WnDW
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 4333335
+ Seed: GZhir84vQEknpc57HcUR
+ History Seed: 6gSGuE0F96fpUKATeR4F
+ Name Seed: zUrP3WceDbdwN8jLhY50
+ Creature Seed: s9z9o0Z7aKA8OL1bhg9i
+*** STARTING NEW GAME ***
+** Loading Fortress **
+Generating world using parameter set CREATE WORLD NOW = 4333335
+ Seed: YN3pi4UMeYUzeBrxrCQi
+ History Seed: 9Hqf03A5mO7l9B69m5YN
+ Name Seed: HdcpDTWfUclBBBA291L9
+ Creature Seed: T9lzQhajhW04g1f8pL8F
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 3333333
+ Seed: rDXJkXTVYXsO5BtQZ60m
+ History Seed: T8t9YaYGNHCH3yLJuQOT
+ Name Seed: 9KdghvutGZoHW2QcAlss
+ Creature Seed: ACvJbFodI4yk6KTEVubW
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 2111111
+ Seed: 86KJO0xUL0xUqSDLWdM6
+ History Seed: 2OJyFWPU9cs3gMvW5Z6F
+ Name Seed: 2aAUmdqVncOrFuZP6KG8
+ Creature Seed: y8gyWtir2tEH4UnPBGri
+*** STARTING NEW GAME ***
+Generating world using parameter set CREATE WORLD NOW = 1111111
+ Seed: udOIajuDPkzVRAwdZYvP
+ History Seed: d02MAmOpm8FarrXfNrUN
+ Name Seed: yzSABZpqwMVJYRkqF2By
+ Creature Seed: UIpydsCOpi89nKraJd6A
+*** STARTING NEW GAME ***

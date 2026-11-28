@@ -11,17 +11,13 @@ Font size: 8x12
 Resizing grid to 150x66
 Resizing font to 8x12
 
-New window size: 3840x2019
+New window size: 1200x2004
 Font size: 8x12
-Resizing grid to 480x168
-Resizing font to 20x30
+Resizing grid to 150x167
+Resizing font to 8x12
 
-Resetting textures
-Resetting textures
-Resetting textures
-Resetting textures
-Resetting textures
-Resetting textures
-Resetting textures
-Resetting textures
-Resetting textures
+New window size: 1977x2004
+Font size: 8x12
+Resizing grid to 247x167
+Resizing font to 11x16
+

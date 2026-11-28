@@ -26,3 +26,14 @@ salmon: Null Pop Num
 shads: Null Pop Num
 path fail: giant cave toad,15,78,131 -> 18,75,134: Id #9284:Path Goal Marauder Mill:Station None at 15,78,131
 path fail: crundle,44,1,117 -> 29,0,117: Id #9290:Path Goal Flee from Opponent:Station Owner at 44,1,117
+alligators: Null Pop Num
+river otters: Null Pop Num
+alligator snapping turtles: Null Pop Num
+sea lampreys: Null Pop Num
+common snapping turtles: Null Pop Num
+minks: Null Pop Num
+platypuses: Null Pop Num
+shads: Null Pop Num
+steelhead trout: Null Pop Num
+brook lampreys: Null Pop Num
+salmon: Null Pop Num
